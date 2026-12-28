@@ -14,7 +14,7 @@ This is a personal blog built with **HonoX** (a meta-framework for Hono) and dep
 - **Package Manager**: Bun
 - **Styling**: TailwindCSS
 - **Content**: MDX with frontmatter
-- **Type Checker**: TypeScript (native TypeScript compiler via `tsgo`)
+- **Type Checker**: TypeScript 7 (native `tsc`)
 - **Linter/Formatter**: Biome
 
 ## Development Commands
@@ -126,7 +126,7 @@ MDX files are processed with the following plugins (configured in `vite.config.t
 - **CI/CD**: GitHub Actions workflow (`.github/workflows/pull_request.yml`) runs on PRs:
   - Installs dependencies with Bun
   - Builds project
-  - Type checks with `tsgo`
+  - Type checks with `tsc`
   - Runs Biome checks
   - Deploys preview to Cloudflare Workers
   - Posts preview URL as PR comment
@@ -164,7 +164,7 @@ Create a new file in `app/routes/` following HonoX conventions:
 
 ## Type Checking Notes
 
-This project uses `tsgo` (native TypeScript compiler) instead of `tsc`. The `tsconfig.json` enables `isolatedDeclarations` mode for faster type checking.
+This project uses TypeScript 7 (the native Go-based `tsc`). It is installed under the `@typescript/native` alias because some build dependencies (honox → precinct) still require the TypeScript 5 JS API from `typescript`. The `tsconfig.json` enables `isolatedDeclarations` mode for faster type checking.
 
 ## Important Files
 
