@@ -6,16 +6,7 @@ import {
 } from "hono/jsx";
 
 type SupportedTranslatorAPI =
-  | "en"
-  | "zn"
-  | "ja"
-  | "pt"
-  | "ru"
-  | "es"
-  | "tr"
-  | "hi"
-  | "vi"
-  | "bn";
+  "en" | "zn" | "ja" | "pt" | "ru" | "es" | "tr" | "hi" | "vi" | "bn";
 const SELECT_OPTIONS: SupportedTranslatorAPI[] = [
   "ja",
   "en",
