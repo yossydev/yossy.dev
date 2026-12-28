@@ -27,7 +27,7 @@
     "rss-parser": "^3.13.0"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2",
+    "@biomejs/biome": "^2.0.6",
     "@cloudflare/workers-types": "^4.20260702.1",
     "@hono/bun": "^1.0.3",
     "@hono/vite-build": "^1.13.0",
