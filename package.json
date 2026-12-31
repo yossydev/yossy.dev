@@ -28,7 +28,7 @@
   },
   "devDependencies": {
     "@biomejs/biome": "^2",
-    "@cloudflare/workers-types": "^4.20260702.1",
+    "@cloudflare/workers-types": "^5.20261229.1",
     "@hono/bun": "^1.0.3",
     "@hono/vite-build": "^1.13.0",
     "@hono/vite-ssg": "^0.3.3",
