@@ -8,7 +8,7 @@
         "@mdx-js/rollup": "^3.1.1",
         "@xterm/xterm": "^5.5.0",
         "highlight.js": "^11.13.0",
-        "hono": "^4.13.28",
+        "hono": "^5.0.8",
         "honox": "^0.1.64",
         "rehype-highlight": "^7.0.2",
         "remark-frontmatter": "^5.0.0",
@@ -565,7 +565,7 @@
 
     "highlight.js": ["highlight.js@11.13.0", "", {}, "sha512-eyn4tCkC3kKevzvqd8cCxa2q32BRvWj9unB3+4X+2O1JYYuet+bOcKi5eSmnj/T4efffovvinVoYZa0qO/PgQw=="],
 
-    "hono": ["hono@4.13.28", "", {}, "sha512-LasKPaq2ZPkVTAOZj374th7lD1UXJx3Pl6dBmGzMi1KAoLd9JIiRABP8mlA3oKKF5JQmVD3EtBMUjVY6CtCwtw=="],
+    "hono": ["hono@5.0.8", "", {}, "sha512-aqbUkZnz3AJIBk7bjIOivW3rsoYTgU0lQkP7u9HoPLu3z773Qtiiz93mZ7sd4fhYv/s84uubDV9m29fkLy/LVg=="],
 
     "honox": ["honox@0.1.64", "", { "dependencies": { "@babel/generator": "7.29.1", "@babel/parser": "7.29.3", "@babel/traverse": "7.29.0", "@babel/types": "7.29.0", "@hono/vite-dev-server": "^0.25.1", "jsonc-parser": "3.3.1", "precinct": "12.2.0" }, "optionalDependencies": { "@rollup/rollup-linux-x64-gnu": "^4.9.6" }, "peerDependencies": { "hono": ">=4.* || ^5.0.0-0" } }, "sha512-EbcXUouWTnxld3TK2u0bRwM6uW14xVzDUSPlbihy3TGHZPbRCrz5Xv6NXDN9KIL7GqAd6uZ5TVYHLFenqpsF5A=="],
 
