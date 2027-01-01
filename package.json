@@ -29,7 +29,7 @@
   "devDependencies": {
     "@biomejs/biome": "^2",
     "@cloudflare/workers-types": "^4.20260702.1",
-    "@hono/bun": "^1.0.3",
+    "@hono/bun": "^1.0.4",
     "@hono/vite-build": "^1.13.0",
     "@hono/vite-ssg": "^0.3.3",
     "@tailwindcss/postcss": "^4.3.5",

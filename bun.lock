@@ -18,7 +18,7 @@
       "devDependencies": {
         "@biomejs/biome": "^2",
         "@cloudflare/workers-types": "^4.20260702.1",
-        "@hono/bun": "^1.0.3",
+        "@hono/bun": "^1.0.4",
         "@hono/vite-build": "^1.13.0",
         "@hono/vite-ssg": "^0.3.3",
         "@tailwindcss/postcss": "^4.3.5",
@@ -153,7 +153,7 @@
 
     "@esbuild/win32-x64": ["@esbuild/win32-x64@0.28.2", "", { "os": "win32", "cpu": "x64" }, "sha512-5ebpxr3nWMzrL/rnUI755Jkuee0bHL/Gq0WTF9lvcpv73wAp5eu8MfBUgWK9bhWvZjj7yX8etf/8tI8Ney695g=="],
 
-    "@hono/bun": ["@hono/bun@1.0.3", "", { "peerDependencies": { "hono": ">=4.13.9 || ^5.0.0-0" } }, "sha512-1wbXG+EUJw7q96U/KOLudYF3Qd8FAvmteh/p7oFofEYcpuOD7Y3B0l6alafU4+58ubtEldIW+gMDNGBIQ+VEQQ=="],
+    "@hono/bun": ["@hono/bun@1.0.4", "", { "peerDependencies": { "hono": ">=4.13.9 || ^5.0.0-0" } }, "sha512-Qp7RoXhCnz8/ASlCFSBcKQrnFgMEnnWYDYBwpYUZxnStadSueleN7DZ+B5YWjwwwJ0cZfl+LUJERiJokMvuLGg=="],
 
     "@hono/node-server": ["@hono/node-server@1.19.20", "", { "peerDependencies": { "hono": "^4" } }, "sha512-b9Pd/OQ0/jmr0G1ai8plJ2DIYopm+7sKq6c5SVw7prr70dTObLso9lPIstkZuz3FXT4U4bD82bYY6/pwfIUsng=="],
 
